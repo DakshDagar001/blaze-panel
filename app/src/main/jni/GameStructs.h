@@ -228,8 +228,13 @@ namespace GameState {
     // Thread safety
     inline std::mutex   playerMutex;
 
+    // Aimbot target state
+    inline Vector3      aimbotTargetPos;
+    inline bool         hasAimbotTarget = false;
+    inline void*        lastAimTargetPlayerID = nullptr;
+
     // Function pointers (resolved at hook time)
-    inline void* (*fn_GetAttackableCenterWS)(void* instance) = nullptr;
+    inline Vector3 (*fn_GetAttackableCenterWS)(void* instance) = nullptr;
     inline bool  (*fn_get_IsDead)(void* instance) = nullptr;
     inline bool  (*fn_IsVisible)(void* instance) = nullptr;
     inline int   (*fn_get_TeamIndex)(void* instance) = nullptr;

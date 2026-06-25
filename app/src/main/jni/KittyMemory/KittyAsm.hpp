@@ -182,7 +182,7 @@ namespace KittyArm32
 
 namespace KittyArm64
 {
-    inline int64_t signExtend(uint32_t val, int bits)
+    inline int64_t signExtend(uint64_t val, int bits)
     {
         if (bits <= 0 || bits >= 64)
             return (int64_t)val;

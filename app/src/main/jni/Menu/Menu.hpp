@@ -3,6 +3,8 @@
 
 #include "Jni.hpp"
 
+extern "C" {
+
 void Init(JNIEnv *env, jobject thiz, jobject ctx, jobject title, jobject subtitle);
 
 void setText(JNIEnv *env, jobject obj, const char* text);
@@ -18,5 +20,6 @@ jobjectArray GetFeatureList(JNIEnv *env, jobject context);
 void Changes(JNIEnv *env, jclass clazz, jobject obj,
              jint featNum, jstring featName, jint value, jlong Lvalue,
              jboolean boolean, jstring str);
+}
 
 #endif

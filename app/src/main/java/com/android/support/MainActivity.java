@@ -16,6 +16,8 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        Main.StartWithoutPermission(this);
+
         //To launch game activity
         if (!hasLaunched) {
             hasLaunched = true;
@@ -28,8 +30,5 @@ public class MainActivity extends Activity {
                 // Game activity not found — that's fine, we continue to start the menu overlay
             }
         }
-
-        // Always start the mod menu overlay service
-        Main.Start(this);
     }
 }

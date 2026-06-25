@@ -13,6 +13,8 @@
 
 uintptr_t getLibraryAddress(const char *library);
 
+void* getAbsAddress(const char *libraryName, uintptr_t relativeAddr);
+
 void* getAbsoluteAddress(const char *libraryName, const char *relative);
 
 void* getRelativeAddress(const char *libraryName, const char *rootOffset, const char *addOffset);

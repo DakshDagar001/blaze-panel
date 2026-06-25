@@ -1,6 +1,7 @@
 #include "Includes/obfuscate.h"
 #include "Menu/Menu.hpp"
 
+extern "C" {
 void Init(JNIEnv *env, jobject thiz, jobject ctx, jobject title, jobject subtitle) {
     //Set sub title
     setText(env, title, OBFUSCATE("<b>Modded by (yourname)</b>"));
@@ -69,4 +70,15 @@ jobjectArray SettingsList(JNIEnv *env, jobject activityObject) {
         env->SetObjectArrayElement(ret, i, env->NewStringUTF(features[i]));
 
     return (ret);
+}
+
+jobjectArray GetFeatureList(JNIEnv *env, jobject context) {
+    return nullptr;
+}
+
+void Changes(JNIEnv *env, jclass clazz, jobject obj,
+             jint featNum, jstring featName, jint value, jlong Lvalue,
+             jboolean isOn, jstring str) {
+    // Legacy menu changes - ignored as we use ImGui
+}
 }

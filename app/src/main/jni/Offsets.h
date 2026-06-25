@@ -4,32 +4,40 @@
 #include <cstdint>
 
 // ═══════════════════════════════════════════════════════════
-//  BlazeXiters — OB53 64-Bit ARM64 Offsets
-//  Source: Max 64Bit OB53 Dump.cs | Image: Assembly-CSharp.dll
+//  BlazeXiters — OB54 64-Bit ARM64 Offsets
+//  Source: OB54 MAX DUMP.cs | Image: Assembly-CSharp.dll
 //  Architecture: ARM64
 // ═══════════════════════════════════════════════════════════
 
 namespace Offsets {
 
     // ════════════════════════════════════════════════
+    //  InitBase — Anti-Ban / Anti-Cheat
+    // ════════════════════════════════════════════════
+    namespace InitBase {
+        constexpr uintptr_t Address              = 0xA986E9C;
+    }
+
+    // ════════════════════════════════════════════════
     //  AttackableEntity — COW.GamePlay.AttackableEntity
     // ════════════════════════════════════════════════
     namespace AttackableEntity {
-        // Methods
-        constexpr uintptr_t get_IsDead              = 0x680E724;
-        constexpr uintptr_t set_IsDead              = 0x680E76C;
-        constexpr uintptr_t GetAttackableCenterWS   = 0x680E7F4;
-        constexpr uintptr_t GetAttackableRadius     = 0x680E858;
-        constexpr uintptr_t GetHitDamagePos         = 0x680E8AC;
-        constexpr uintptr_t IsVisible               = 0x680EB54;
-        constexpr uintptr_t NeedAssist              = 0x680E918;
-        constexpr uintptr_t CanAssistByWeapon       = 0x680E968;
-        constexpr uintptr_t IsSameTeamWithPlayerID  = 0x680E9CC;
-        constexpr uintptr_t get_CanBeLockedByAimAssist = 0x680F11C;
-        constexpr uintptr_t TakeDamage              = 0x680EAEC;
-        constexpr uintptr_t TakeHealing             = 0x680EB54;
-        constexpr uintptr_t get_LockedAimingCollider = 0x680EA60;
-        constexpr uintptr_t set_LockedAimingCollider = 0x680EA68;
+        // Methods (OB54 updated RVAs)
+        constexpr uintptr_t get_IsDead              = 0x703A028;
+        constexpr uintptr_t set_IsDead              = 0x703A070;
+        constexpr uintptr_t GetAttackableCenterWS   = 0x703A0F8;
+        constexpr uintptr_t GetAttackableRadius     = 0x703A15C;
+        constexpr uintptr_t GetHitDamagePos         = 0x703A1B0;
+        constexpr uintptr_t NeedAssist              = 0x703A21C;
+        constexpr uintptr_t CanAssistByWeapon       = 0x703A26C;
+        constexpr uintptr_t IsSameTeamWithPlayerID  = 0x703A2D0;
+        constexpr uintptr_t get_LockedAimingCollider = 0x703A354;
+        constexpr uintptr_t set_LockedAimingCollider = 0x703A35C;
+        constexpr uintptr_t TakeDamage              = 0x703A364;
+        constexpr uintptr_t TakeHealing             = 0x703A3E8;
+        constexpr uintptr_t IsVisible               = 0x703A450;
+        constexpr uintptr_t IsStreamerVisible        = 0x703A548;
+        constexpr uintptr_t get_CanBeLockedByAimAssist = 0x703A9C8;
 
         // Field offsets
         constexpr uintptr_t Field_IsDead            = 0x7C;
@@ -40,39 +48,82 @@ namespace Offsets {
     //  Player — COW.GamePlay.Player
     // ════════════════════════════════════════════════
     namespace Player {
-        // Methods
-        constexpr uintptr_t get_UserID              = 0x684BF1C;
-        constexpr uintptr_t GetShowUserID           = 0x684BFC8;
-        constexpr uintptr_t get_PlayerID            = 0x68246B8;
-        constexpr uintptr_t get_ServiceGroupID      = 0x684C150;
-        constexpr uintptr_t get_TeamIndex           = 0x684C254;
-        constexpr uintptr_t set_TeamIndex           = 0x684C25C;
-        constexpr uintptr_t get_KillerPlayerID      = 0x684C270;
-        constexpr uintptr_t get_NickName            = 0x684C3A0;
-        constexpr uintptr_t get_FixedNickNameWithAlias = 0x684C454;
-        constexpr uintptr_t get_GroupName            = 0x684C29C;
-        constexpr uintptr_t get_IsDoingAction       = 0x684CA94;
-        constexpr uintptr_t get_HasVest             = 0x684CC28;
-        constexpr uintptr_t get_HasHelmet           = 0x684CCF8;
-        constexpr uintptr_t get_IsReady             = 0x684CF70;
-        constexpr uintptr_t get_CharacterController = 0x684CEC8;
-        constexpr uintptr_t GetAttackableCenterWS   = 0x684BDE8;
-        constexpr uintptr_t GetAttackableRadius     = 0x684BE40;
-        constexpr uintptr_t GetRuntimeMainCameraTransform = 0x684B5D4;
-        constexpr uintptr_t get_IsSamoAI            = 0x684C028;
+        // Methods (OB54 updated RVAs)
+        constexpr uintptr_t get_UserID              = 0x7079668;
+        constexpr uintptr_t GetShowUserID           = 0x70796B0;
+        constexpr uintptr_t get_PlayerID            = 0x7050F4C;
+        constexpr uintptr_t get_ServiceGroupID      = 0x7079804;
+        constexpr uintptr_t get_TeamIndex           = 0x7079998;
+        constexpr uintptr_t set_TeamIndex           = 0x70799A0;
+        constexpr uintptr_t get_KillerPlayerID      = 0x70799BC;
+        constexpr uintptr_t get_NickName            = 0x7079AE4;
+        constexpr uintptr_t get_FixedNickNameWithAlias = 0x7079B90;
+        constexpr uintptr_t get_GroupName            = 0x70799E8;
+        constexpr uintptr_t get_IsDoingAction       = 0x707A1C0;
+        constexpr uintptr_t get_HasVest             = 0x707A354;
+        constexpr uintptr_t get_HasHelmet           = 0x707A424;
+        constexpr uintptr_t get_IsReady             = 0x707A69C;
+        constexpr uintptr_t get_CharacterController = 0x707A5F4;
+        constexpr uintptr_t GetAttackableCenterWS   = 0x7078E4C;
+        constexpr uintptr_t GetAttackableRadius     = 0x7079534;
+        constexpr uintptr_t GetRuntimeMainCameraTransform = 0x7078D1C;
+        constexpr uintptr_t get_IsSamoAI            = 0x7079774;
 
-        // Field offsets
+        // Field offsets (OB54 updated)
         constexpr uintptr_t Field_IsFrozenKnockDown = 0xA8;
-        constexpr uintptr_t Field_isInZeppelin      = 0x294;
-        constexpr uintptr_t Field_UseAimForwardAsForward = 0x2D4;
-        constexpr uintptr_t Field_MainCameraTransform = 0x398;
-        constexpr uintptr_t Field_IsCadet           = 0x3B0;
-        constexpr uintptr_t Field_PlayerID          = 0x3B8;
-        constexpr uintptr_t Field_TeamModeID        = 0x3E4;
-        constexpr uintptr_t Field_OriginalNickName  = 0x448;
-        constexpr uintptr_t Field_IsClientBot       = 0x450;
-        constexpr uintptr_t Field_JumpCount         = 0x204;
-        constexpr uintptr_t Field_InventoryMap3P    = 0x230;
+        constexpr uintptr_t Field_JumpCount         = 0x1F4;
+        constexpr uintptr_t Field_PhysicalCCT       = 0x200;
+        constexpr uintptr_t Field_InventoryMap3P    = 0x220;
+        constexpr uintptr_t Field_isInZeppelin      = 0x284;
+        constexpr uintptr_t Field_UseAimForwardAsForward = 0x2C4;
+        constexpr uintptr_t Field_MainCameraTransform = 0x388;
+        constexpr uintptr_t Field_IsCadet           = 0x3A0;
+        constexpr uintptr_t Field_PlayerID          = 0x3A8;
+        constexpr uintptr_t Field_TeamModeID        = 0x3D4;
+        constexpr uintptr_t Field_OriginalNickName  = 0x438;
+        constexpr uintptr_t Field_IsClientBot       = 0x440;
+        constexpr uintptr_t Field_Speed             = 0x500;
+        constexpr uintptr_t Field_m_AimAssist       = 0x5D8;
+        constexpr uintptr_t Field_m_AimAssistIceWall = 0x5E0;
+        constexpr uintptr_t Field_m_GetInVehicle    = 0x498;
+        constexpr uintptr_t Field_IsSkillActive     = 0xA78;
+        constexpr uintptr_t Field_m_TransformObject = 0x11E8;
+    }
+
+    // ════════════════════════════════════════════════
+    //  Bone System — ITransformNode fields on Player
+    // ════════════════════════════════════════════════
+    namespace Bones {
+        constexpr uintptr_t Head                = 0x638;
+        constexpr uintptr_t Neck                = 0x640;
+        constexpr uintptr_t Chest               = 0x648;
+        constexpr uintptr_t Hips                = 0x650;
+        constexpr uintptr_t LeftArm             = 0x658;
+        constexpr uintptr_t LeftForeArm         = 0x660;
+        constexpr uintptr_t RightArm            = 0x668;
+        constexpr uintptr_t RightForeArm        = 0x670;
+        constexpr uintptr_t LeftUpLeg           = 0x678;
+        constexpr uintptr_t LeftLeg             = 0x680;
+        constexpr uintptr_t RightUpLeg          = 0x688;
+        constexpr uintptr_t RightLeg            = 0x690;
+        constexpr uintptr_t Spine               = 0x698;
+        constexpr uintptr_t Root                = 0x6A0;
+        constexpr uintptr_t Extra14             = 0x6A8;
+        constexpr uintptr_t Extra15             = 0x6B0;
+        constexpr uintptr_t Extra16             = 0x6B8;
+        constexpr uintptr_t Extra17             = 0x6C0;
+        constexpr uintptr_t Extra18             = 0x6C8;
+        constexpr uintptr_t Extra19             = 0x6D0;
+
+        // FollowCamera on Player
+        constexpr uintptr_t FollowCamera        = 0x630;
+
+        // Body collider on Player
+        constexpr uintptr_t BodyCollider        = 0x6D8;
+
+        // Legacy fields preserved
+        constexpr uintptr_t Field_m_Bones       = 0x50;
+        constexpr uintptr_t Field_AnimationBaseSpeed = 0x4C;
     }
 
     // ════════════════════════════════════════════════
@@ -100,6 +151,7 @@ namespace Offsets {
     namespace AimAssist {
         constexpr uintptr_t AimAssistDistance        = 0x28;
         constexpr uintptr_t AimAssistCenterOffset    = 0x2C;
+        // OB53 legacy — verify for OB54
         constexpr uintptr_t get_AimAssistDistance    = 0x7E43F74;
         constexpr uintptr_t set_AimAssistDistance    = 0x7E43F7C;
     }
@@ -108,7 +160,7 @@ namespace Offsets {
     //  Crosshair / Drag Headshot
     // ════════════════════════════════════════════════
     namespace Crosshair {
-        // Methods
+        // Methods (OB53 legacy — verify for OB54)
         constexpr uintptr_t OnUIInit                = 0x4910C78;
         constexpr uintptr_t FrameTick               = 0x49155EC;
         constexpr uintptr_t Update                  = 0x491E644;
@@ -131,6 +183,10 @@ namespace Offsets {
         constexpr uintptr_t Field_m_AimCenterMap    = 0x180;
         constexpr uintptr_t Field_m_AimMap          = 0x188;
         constexpr uintptr_t Field_m_LastAimTargetPlayerID = 0x200;
+
+        // UIInGameScene crosshair controller offsets (OB54)
+        constexpr uintptr_t Scene_CrossHairCtrl     = 0x6A8;
+        constexpr uintptr_t Scene_CrosshairOBCtrl   = 0x6B0;
     }
 
     // ════════════════════════════════════════════════
@@ -150,10 +206,14 @@ namespace Offsets {
         constexpr uintptr_t SetRotationSensitivity  = 0x5073F18;
         constexpr uintptr_t LookAtPosition          = 0x507421C;
         constexpr uintptr_t LookAtTarget            = 0x5074564;
+
+        // OB54 FollowCamera offsets
+        constexpr uintptr_t FollowCamera_Camera     = 0xB8;
+        constexpr uintptr_t Scene_MainCamera        = 0x30;
     }
 
     // ════════════════════════════════════════════════
-    //  DamageInfo — ELMGJKHIIAA
+    //  DamageInfo — GLLLEDKLLDA (OB54)
     // ════════════════════════════════════════════════
     namespace DamageInfo {
         constexpr uintptr_t Field_DamageValue       = 0x10;
@@ -168,7 +228,7 @@ namespace Offsets {
         constexpr uintptr_t Field_IsHeadshot        = 0x72;
         constexpr uintptr_t Field_ExtraParam        = 0x74;
 
-        // Static methods
+        // Static methods (OB53 legacy — verify for OB54)
         constexpr uintptr_t CalcDamageToPlayer      = 0x7037328;
         constexpr uintptr_t CalcDamageToEntity      = 0x70374C4;
         constexpr uintptr_t Constructor             = 0x703A970;
@@ -212,10 +272,11 @@ namespace Offsets {
     // ════════════════════════════════════════════════
     namespace Movement {
         constexpr uintptr_t Field_moveSpeedScale    = 0x20;
+        constexpr uintptr_t Field_PlayerSpeed       = 0x500;  // Player.Speed field
     }
 
     // ════════════════════════════════════════════════
-    //  Guest / Account
+    //  Guest / Account — Brutal Guest
     // ════════════════════════════════════════════════
     namespace Account {
         constexpr uintptr_t OnBtnGuestLogin         = 0x4EC4210;
@@ -234,7 +295,7 @@ namespace Offsets {
     }
 
     // ════════════════════════════════════════════════
-    //  Collider / Bone System
+    //  Collider / Hit System
     // ════════════════════════════════════════════════
     namespace Collider {
         constexpr uintptr_t Field_m_collider        = 0x10;
@@ -246,19 +307,15 @@ namespace Offsets {
     }
 
     // ════════════════════════════════════════════════
-    //  Bone System
-    // ════════════════════════════════════════════════
-    namespace Bones {
-        constexpr uintptr_t Field_m_Bones           = 0x50;
-        constexpr uintptr_t Field_AnimationBaseSpeed = 0x4C;
-    }
-
-    // ════════════════════════════════════════════════
     //  UMA / Avatar
     // ════════════════════════════════════════════════
     namespace UMA {
         constexpr uintptr_t Field_isLocalPlayer     = 0x80;
         constexpr uintptr_t Field_m_IsLocalPlayerUma = 0xE0;
+        constexpr uintptr_t Field_umaData           = 0x28;     // UMAAvatarBase.umaData
+        constexpr uintptr_t Field_skeleton          = 0x138;    // UMAData.skeleton
+        constexpr uintptr_t Field_m_umaData_renderer = 0x38;   // Renderer.m_umaData
+        constexpr uintptr_t Field_boneInfo          = 0x18;     // UMASkeleton.boneInfo
     }
 
     // ════════════════════════════════════════════════
@@ -277,6 +334,25 @@ namespace Offsets {
         constexpr uintptr_t DrawBox_OnDrawGizmos    = 0x336FCDC;
         constexpr uintptr_t DrawSphere_OnDrawGizmos = 0x336FDE0;
         constexpr uintptr_t Field_LineColor         = 0x20;
+    }
+
+    // ════════════════════════════════════════════════
+    //  HP System
+    // ════════════════════════════════════════════════
+    namespace HP {
+        constexpr uintptr_t Field_m_HP              = 0xA4;     // From dump line 7762
+    }
+
+    // ════════════════════════════════════════════════
+    //  Anti-Ban Patching
+    // ════════════════════════════════════════════════
+    namespace AntiBan {
+        constexpr uintptr_t InitBase                = 0xA986E9C;
+        // Patch strategies:
+        // 1. NOP the anti-cheat init call at InitBase
+        // 2. Hook il2cpp_init to skip TEA/ACE Shield
+        // 3. Patch ptrace to prevent debugger detection
+        // 4. Cloak /proc/self/maps from scanning
     }
 }
 
